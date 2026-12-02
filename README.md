@@ -2,6 +2,18 @@
 
 Repo para aprender los fundamentos de programación **practicando**, con Python.
 Está pensado para dos personas: quien aprende y quien acompaña (tutor, amigo, compañero).
+Todo se ejecuta de forma local, en la computadora de cada uno.
+
+## Antes de empezar
+
+Si es la primera vez que programás, arrancá por la carpeta `Teoria/PrimerosPasos/` y seguí las
+guías en este orden:
+
+| Orden | Guía | Qué resuelve |
+|---|---|---|
+| 1 | [Instalacion_del_entorno.md](Teoria/PrimerosPasos/Instalacion_del_entorno.md) | Instalar VS Code, Python y Git, crear la cuenta de GitHub y descargar este repo |
+| 2 | [Terminal_basica.md](Teoria/PrimerosPasos/Terminal_basica.md) | Abrir la terminal, moverse entre carpetas y ejecutar programas |
+| 3 | [Git_y_GitHub.md](Teoria/PrimerosPasos/Git_y_GitHub.md) | Guardar y subir tu trabajo |
 
 ## Cómo funciona
 
@@ -10,7 +22,7 @@ El repo tiene dos carpetas principales:
 | Carpeta | Qué contiene |
 |---|---|
 | `Practicas/` | Los ejercicios, agrupados por bloque. Es donde se escribe código. |
-| `Teoria/` | Los conceptos de cada bloque (`Bloque_01.md`, y los que se vayan sumando) y la plantilla para crear ejercicios nuevos. |
+| `Teoria/` | Las guías de `PrimerosPasos/` (instalación, terminal, Git), los conceptos de cada bloque (`Bloque_01.md`, y los que se vayan sumando) y la plantilla para crear ejercicios nuevos. |
 
 Cada **bloque** agrupa varios temas relacionados y tiene ejercicios **integradores**, con
 varios puntos (a, b, c…) que se resuelven en orden. El foco está en entender los conceptos
@@ -39,6 +51,10 @@ programacion-101/
 │       ├── Ejercicio_02/
 │       └── ... hasta Ejercicio_10/
 └── Teoria/
+    ├── PrimerosPasos/
+    │   ├── Instalacion_del_entorno.md
+    │   ├── Terminal_basica.md
+    │   └── Git_y_GitHub.md
     ├── Bloque_01.md
     └── Plantilla/
         ├── consigna.md
@@ -73,29 +89,22 @@ medida que se avanza.
 
 1. Repasar la teoría del bloque en `Teoria/Bloque_XX.md`.
 2. Leer `consigna.md` completo antes de escribir código.
-3. Abrir `main.py` y resolver los puntos **en orden**, ejecutando después de cada uno.
+3. Abrir `main.py` en VS Code y resolver los puntos **en orden**, ejecutando después de cada uno.
 4. Si algo falla, leer el mensaje de error antes de pedir ayuda: dice la línea y el motivo.
 5. Cuando el programa hace lo que pide la consigna, revisar el criterio de "listo".
 6. Explicar con palabras propias qué hace cada parte. Si se puede explicar, se entendió.
 
-## Cómo ejecutar el código
+## Cómo ejecutar un ejercicio
 
-**Opción A: sin instalar nada (en el navegador)**
-- Programiz: https://www.programiz.com/python-programming/online-compiler
-- Python Tutor (muestra paso a paso qué hace cada línea): https://pythontutor.com/python-compiler.html
+1. Abrir una terminal dentro de la carpeta del ejercicio. En VS Code: clic derecho sobre la
+   carpeta (por ejemplo `Ejercicio_01`) y **Open in Integrated Terminal**.
+2. Ejecutar:
 
-Se copia el contenido de `main.py`, se pega en el editor y se ejecuta.
-
-**Opción B: en la computadora**
-1. Instalar Python 3.10 o superior desde https://www.python.org/downloads/
-2. Abrir una terminal en la carpeta del repo.
-3. Ejecutar un ejercicio:
-
-```bash
-python Practicas/Bloque_01/Ejercicio_01/main.py
+```
+py main.py
 ```
 
-En algunos sistemas el comando es `python3` en vez de `python`.
+Guardar el archivo (`Ctrl+S`) antes de ejecutar. En macOS y Linux el comando es `python3 main.py`.
 
 ## Para quien acompaña
 
